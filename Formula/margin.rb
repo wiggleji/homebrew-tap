@@ -6,9 +6,9 @@
 class Margin < Formula
   desc "Git client with notes on branches, commits and tasks"
   homepage "https://github.com/wiggleji/margin"
-  url "https://github.com/wiggleji/margin/releases/download/v0.13.0/margin-0.13.0-linux-x64.tar.gz"
-  version "0.13.0"
-  sha256 "da7823ab9d7a19e7a2c5ef8de7f46240ee7c1ef29cfe25d9b788ec946a6ef144"
+  url "https://github.com/wiggleji/margin/releases/download/v0.14.0/margin-0.14.0-linux-x64.tar.gz"
+  version "0.14.0"
+  sha256 "d56e80858c49d6ca3ef92302134ae23cf91f320001cfc83bc1d326b2acae8012"
   license "MIT"
 
   livecheck do
