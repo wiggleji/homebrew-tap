@@ -2,8 +2,8 @@
 # by the Release workflow, with the version and the DMG's SHA-256 filled in.
 #   brew install --cask wiggleji/tap/margin
 cask "margin" do
-  version "0.17.0"
-  sha256 "eef255cff975e10729cc1c13c9045f855403fcb611ed0c97f9f82a1ac9d3bf38"
+  version "0.18.0"
+  sha256 "258c31ecc32bf051d9aeba3776d89a4f7cf1ac0a3b734d3b758617940f44f23e"
 
   url "https://github.com/wiggleji/margin/releases/download/v#{version}/Margin-#{version}.dmg"
   name "Margin"
